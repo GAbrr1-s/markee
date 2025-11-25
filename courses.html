@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduMarketing — Онлайн-курсы</title>
+<style>
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background:#f7f9fc; color:#333; margin:0; padding:0;}
+header.header { display:flex; justify-content:space-between; align-items:center; padding:15px 50px; background:#1a73e8; color:#fff; box-shadow:0 4px 8px rgba(0,0,0,0.1); }
+header .logo { font-weight:bold; font-size:22px; }
+header nav a { margin-left:20px; color:#fff; text-decoration:none; font-weight:500; transition:0.3s; }
+header nav a:hover { text-decoration: underline; }
+
+main { max-width:1000px; margin:50px auto; padding:0 20px; }
+.course-card { background:linear-gradient(145deg,#ffffff,#e8f0fe); border-left:6px solid #1a73e8; border-radius:14px; box-shadow:0 8px 20px rgba(0,0,0,0.08); margin:25px 0; padding:25px 30px; transition: transform 0.3s, box-shadow 0.3s; opacity:0; transform:translateY(30px); }
+.course-card:hover { transform:translateY(-5px); box-shadow:0 12px 30px rgba(0,0,0,0.12); }
+.course-card h2 { color:#1a73e8; margin-bottom:12px; font-size:24px; }
+.course-card p { font-size:16px; line-height:1.7; }
+a.button { display:inline-block; margin-top:15px; background:#0d47a1; color:#fff; padding:10px 20px; border-radius:8px; text-decoration:none; font-weight:500; transition:0.3s; }
+a.button:hover { background:#073b8a; }
+
+@keyframes fadeInUp { from { opacity:0; transform:translateY(30px); } to { opacity:1; transform:translateY(0); } }
+</style>
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">EduMarketing</div>
+    <nav>
+        <a href="#">Главная</a>
+    </nav>
+</header>
+
+<main>
+<h1 style="text-align:center; color:#0d47a1; margin-bottom:50px;">Все курсы</h1>
+
+<div class="course-card">
+<h2>Курс 1 — Основы маркетинга</h2>
+<p>Изучите фундаментальные принципы маркетинга, построение стратегии, анализ рынка и работу с клиентами. Курс содержит практические задания и мини-тесты.</p>
+<a href="course1.html" class="button">Перейти к курсу</a>
+</div>
+
+<div class="course-card">
+<h2>Курс 2 — Бизнес-модели и стартапы</h2>
+<p>Научитесь создавать бизнес-модели, развивать стартапы, оценивать рынок и формировать команду. Практические кейсы помогут применить знания на реальных примерах.</p>
+<a href="course2.html" class="button">Перейти к курсу</a>
+</div>
+
+<div class="course-card">
+<h2>Курс 3 — SMM-продвижение</h2>
+<p>Освойте продвижение в социальных сетях, создание контента, вовлечение аудитории и анализ эффективности кампаний. Мини-тесты помогут закрепить знания.</p>
+<a href="course3.html" class="button">Перейти к курсу</a>
+</div>
+
+<div class="course-card">
+<h2>Курс 4 — Бизнес-стратегия</h2>
+<p>Разработайте стратегию компании, проведите SWOT и конкурентный анализ, создайте долгосрочный план развития бизнеса и контролируйте реализацию целей.</p>
+<a href="course4.html" class="button">Перейти к курсу</a>
+</div>
+
+<div class="course-card">
+<h2>Курс 5 — Продажи и переговоры</h2>
+<p>Научитесь продавать эффективно, вести переговоры, работать с возражениями, использовать техники продаж и строить долгосрочные отношения с клиентами.</p>
+<a href="course5.html" class="button">Перейти к курсу</a>
+</div>
+
+</main>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const cards = document.querySelectorAll('.course-card');
+    cards.forEach((el, i) => {
+        setTimeout(() => {
+            el.style.opacity='1';
+            el.style.transform='translateY(0)';
+            el.style.animation='fadeInUp 0.8s ease forwards';
+        }, i*150);
+    });
+});
+</script>
+
+</body>
+</html>
+

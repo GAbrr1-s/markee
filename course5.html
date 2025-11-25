@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Курс 5 — Продажи и переговоры</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f7f9fc; color: #333; }
+header.header { display:flex; justify-content:space-between; align-items:center; padding:15px 50px; background:#1a73e8; color:#fff; box-shadow:0 4px 8px rgba(0,0,0,0.1); }
+header .logo { font-weight:bold; font-size:22px; }
+header nav a { margin-left:20px; color:#fff; text-decoration:none; font-weight:500; transition:0.3s; }
+header nav a:hover { text-decoration: underline; }
+
+main { max-width:1000px; margin:50px auto; padding:0 20px; }
+
+.lesson { margin:30px 0; padding:25px 30px; background:linear-gradient(145deg,#ffffff,#e8f0fe); border-left:6px solid #1a73e8; border-radius:14px; box-shadow:0 8px 20px rgba(0,0,0,0.08); transition: transform 0.3s ease, box-shadow 0.3s ease; opacity:0; transform:translateY(30px); }
+.lesson:hover { transform:translateY(-5px); box-shadow:0 12px 30px rgba(0,0,0,0.12); }
+.lesson h2 { color:#1a73e8; margin-bottom:15px; font-size:24px; }
+.lesson p { line-height:1.7; margin-bottom:15px; font-size:16px; }
+
+.quiz { margin-top:50px; padding:30px; background:#e1f5fe; border-radius:14px; box-shadow:0 6px 20px rgba(0,0,0,0.08); }
+.quiz h3 { color:#0d47a1; margin-bottom:20px; font-size:22px; }
+.quiz p { margin:12px 0 6px 0; }
+.quiz input[type="radio"] { margin-right:10px; }
+.quiz button { margin-top:20px; background:#0d47a1; color:#fff; border:none; padding:12px 30px; border-radius:8px; cursor:pointer; font-size:16px; transition:0.3s; }
+.quiz button:hover { background:#073b8a; }
+#quizResult { margin-top:15px; font-weight:bold; font-size:16px; color:#333; }
+
+@keyframes fadeInUp { from { opacity:0; transform:translateY(30px); } to { opacity:1; transform:translateY(0); } }
+</style>
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">EduMarketing</div>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="courses.html">Все курсы</a>
+    </nav>
+</header>
+
+<main>
+<h1 style="text-align:center; margin-bottom:50px; color:#0d47a1;">Продажи и переговоры</h1>
+
+<!-- Уроки 5 курса -->
+<div class="lesson">
+<h2>Урок 1: Введение в продажи</h2>
+<p>Продажи — это процесс, с помощью которого компания предлагает свои продукты или услуги клиентам и получает за это доход. Успешные продажи основываются на понимании потребностей клиентов, умении предлагать решения и создавать доверительные отношения. Продажи — не просто обмен товара на деньги, а работа с людьми, которая требует навыков коммуникации и аналитического мышления.</p>
+<p>Эффективные продажи повышают доход компании, увеличивают лояльность клиентов и формируют положительный имидж бренда. Понимание психологии покупателя помогает лучше прогнозировать его поведение и выстраивать успешные стратегии взаимодействия.</p>
+</div>
+
+<div class="lesson">
+<h2>Урок 2: Этапы продаж</h2>
+<p>Процесс продаж состоит из нескольких ключевых этапов: поиск клиентов, первичный контакт, выявление потребностей, презентация продукта, обработка возражений, заключение сделки и последующее обслуживание. Каждый этап требует особого подхода и навыков, чтобы вести клиента к покупке естественно и эффективно.</p>
+<p>Успешные менеджеры по продажам умеют адаптировать свои методы под конкретного клиента, использовать активное слушание и демонстрировать ценность продукта. Правильная последовательность действий и понимание психологии клиента повышает вероятность успешной сделки.</p>
+</div>
+
+<div class="lesson">
+<h2>Урок 3: Навыки переговоров</h2>
+<p>Переговоры — это искусство достижения взаимовыгодных решений между двумя сторонами. Важные навыки переговоров включают умение слушать, задавать правильные вопросы, находить компромиссы и контролировать эмоции. Цель переговоров — не победить, а создать доверие и прийти к результату, удовлетворяющему обе стороны.</p>
+<p>Эффективные переговоры помогают укрепить долгосрочные отношения с клиентами, поставщиками и партнерами. Подготовка, анализ интересов другой стороны и гибкость в подходе являются ключевыми элементами успешных переговоров.</p>
+</div>
+
+<div class="lesson">
+<h2>Урок 4: Работа с возражениями</h2>
+<p>Возражения клиентов — это естественная часть процесса продаж. Они показывают интерес и дают возможность обсудить сомнения. Эффективная работа с возражениями требует понимания причин сомнений, предоставления доказательств ценности продукта и демонстрации преимуществ. Важно сохранять спокойствие и профессионализм.</p>
+<p>Правильная обработка возражений увеличивает доверие клиента и повышает вероятность успешной сделки. Ключ к успеху — активное слушание и умение показать, как продукт решает конкретную проблему клиента.</p>
+</div>
+
+<div class="lesson">
+<h2>Урок 5: Техники продаж</h2>
+<p>Существует множество техник продаж: метод SPIN, техника «пакетного предложения», кросс-продажи, апселл, storytelling и другие. Каждая техника направлена на эффективное взаимодействие с клиентом, выявление его потребностей и создание ценности. Выбор подходящей техники зависит от типа продукта, аудитории и ситуации.</p>
+<p>Применение техник продаж позволяет увеличивать конверсии, строить доверие и создавать лояльную клиентскую базу. Умение комбинировать разные методы повышает результативность команды продаж.</p>
+</div>
+
+<div class="lesson">
+<h2>Урок 6: Построение отношений с клиентом</h2>
+<p>Долгосрочные отношения с клиентом ценнее одной сделки. Важно поддерживать контакт после покупки, предоставлять сервис высокого уровня и учитывать пожелания клиента. Укрепление отношений приводит к повторным продажам, рекомендациям и повышению лояльности.</p>
+<p>Система CRM, персонализированные письма и индивидуальный подход помогают поддерживать связь с клиентом и повышают вероятность повторных продаж. Доверительные отношения создают устойчивый рост бизнеса.</p>
+</div>
+
+<div class="lesson">
+<h2>Урок 7: Анализ и улучшение продаж</h2>
+<p>Анализ продаж помогает понять эффективность методов, выявить сильные и слабые стороны и корректировать стратегии. Важно отслеживать конверсии, средний чек, количество успешных сделок и причины отказов. На основе данных можно улучшать процессы и повышать доход компании.</p>
+<p>Постоянное совершенствование навыков, обучение команды и использование аналитики позволяет создавать эффективную систему продаж и достигать стратегических целей компании.</p>
+</div>
+
+<!-- Мини-тест -->
+<div class="quiz">
+<h3>Мини-тест: Проверь свои знания</h3>
+<form id="quizForm5">
+<p>1. Что является основной целью продаж?</p>
+<label><input type="radio" name="q1" value="wrong"> Просто обмен товара на деньги</label><br>
+<label><input type="radio" name="q1" value="correct"> Удовлетворение потребностей клиента и получение дохода</label><br>
+<label><input type="radio" name="q1" value="wrong"> Максимальное количество звонков</label><br>
+
+<p>2. Какие этапы включают процесс продаж?</p>
+<label><input type="radio" name="q2" value="wrong"> Только презентация и заключение сделки</label><br>
+<label><input type="radio" name="q2" value="correct"> Поиск клиентов, контакт, выявление потребностей, презентация, обработка возражений, сделка, обслуживание</label><br>
+<label><input type="radio" name="q2" value="wrong"> Только обработка возражений и заключение сделки</label><br>
+
+<p>3. Что важно при переговорах?</p>
+<label><input type="radio" name="q3" value="wrong"> Давить на клиента</label><br>
+<label><input type="radio" name="q3" value="correct"> Слушать, задавать вопросы, находить компромиссы</label><br>
+<label><input type="radio" name="q3" value="wrong"> Игнорировать возражения</label><br>
+
+<p>4. Как правильно работать с возражениями?</p>
+<label><input type="radio" name="q4" value="wrong"> Спорить с клиентом</label><br>
+<label><input type="radio" name="q4" value="correct"> Понимать причины, давать доказательства и сохранять профессионализм</label><br>
+<label><input type="radio" name="q4" value="wrong"> Игнорировать</label><br>
+
+<p>5. Почему важен анализ продаж?</p>
+<label><input type="radio" name="q5" value="wrong"> Чтобы больше звонить клиентам</label><br>
+<label><input type="radio" name="q5" value="correct"> Чтобы понять эффективность и улучшать процесс</label><br>
+<label><input type="radio" name="q5" value="wrong"> Чтобы снизить расходы на рекламу</label><br>
+
+<button type="button" onclick="checkQuiz('quizForm5','quizResult')">Проверить ответы</button>
+</form>
+<p id="quizResult"></p>
+</div>
+
+</main>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const lessons = document.querySelectorAll('.lesson');
+    lessons.forEach((el, i) => {
+        setTimeout(() => {
+            el.style.opacity='1';
+            el.style.transform='translateY(0)';
+            el.style.animation='fadeInUp 0.8s ease forwards';
+        }, i*150);
+    });
+});
+function checkQuiz(formId,resultId){
+    let correct=0;
+    const form=document.getElementById(formId);
+    for(let i=1;i<=5;i++){
+        const q=form['q'+i];
+        for(let j=0;j<q.length;j++){
+            if(q[j].checked && q[j].value==='correct') correct++;
+        }
+    }
+    document.getElementById(resultId).innerHTML=`Вы правильно ответили на ${correct} из 5 вопросов`;
+}
+</script>
+
+</body>
+</html>
+

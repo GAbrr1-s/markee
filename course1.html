@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Курс 1 — Маркетинг с нуля</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f7f9fc;
+    color: #333;
+}
+header.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: #1a73e8;
+    color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+header .logo { font-weight: bold; font-size: 22px; }
+header nav a {
+    margin-left: 20px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+header nav a:hover { text-decoration: underline; }
+
+main { max-width: 1000px; margin: 50px auto; padding: 0 20px; }
+
+.lesson {
+    margin: 30px 0;
+    padding: 25px 30px;
+    background: linear-gradient(145deg, #ffffff, #e8f0fe);
+    border-left: 6px solid #1a73e8;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0;
+    transform: translateY(30px);
+}
+.lesson:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+.lesson h2 {
+    color: #1a73e8;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+.lesson p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.quiz {
+    margin-top: 50px;
+    padding: 30px;
+    background: #e1f5fe;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+.quiz h3 {
+    color: #0d47a1;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+.quiz p { margin: 12px 0 6px 0; }
+.quiz input[type="radio"] { margin-right: 10px; }
+.quiz button {
+    margin-top: 20px;
+    background: #0d47a1;
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.quiz button:hover { background: #073b8a; }
+#quizResult { margin-top: 15px; font-weight: bold; font-size: 16px; color: #333; }
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">EduMarketing</div>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="courses.html">Все курсы</a>
+    </nav>
+</header>
+
+<main>
+<h1 style="text-align:center; margin-bottom:50px; color:#0d47a1;">Маркетинг с нуля</h1>
+
+<!-- Уроки с расширенным текстом -->
+<div class="lesson">
+<h2>Урок 1: Введение в маркетинг</h2>
+<p>Маркетинг — это не просто реклама или продажи. Это комплексная дисциплина, которая позволяет понять, что движет потребителями, создать продукт, который действительно удовлетворяет их потребности, и донести его ценность самым эффективным способом. В основе маркетинга лежит анализ данных, понимание психологии потребителей, стратегическое мышление и креатив. Успешный маркетинг строится на доверии и долгосрочных отношениях с клиентами, а не на разовых продажах.</p>
+<p>Важно понимать, что маркетинг объединяет все процессы компании: от разработки продукта до взаимодействия с клиентами. Компании, игнорирующие маркетинговую стратегию, часто теряют конкурентоспособность.</p>
+</div>
+
+<div class="lesson">
+<h2>Урок 2: Понимание целевой аудитории</h2>
+<p>Целевая аудитория — это основа любой маркетинговой стратегии. Чтобы продукт был востребованным, необходимо глубоко понять, кто его потребители, какие у них интересы, потребности и боли. Для этого используют опросы, интервью, анализ поведения пользователей онлайн и офлайн, создание «портретов клиента».</p>
+<p>Чем точнее компания понимает свою аудиторию, тем более персонализированными и эффективными будут маркетинговые кампании. Такой подход повышает доверие к бренду и увеличивает вероятность покупки. Понимание ЦА помогает правильно распределять бюджет, выбирать каналы продвижения и формулировать ключевые сообщения.</p>
+</div>
+
+<div class="lesson">
+<h2>Урок 3: Основы воронки продаж</h2>
+<p>Воронка продаж показывает путь клиента от первого знакомства с продуктом до совершения покупки. Этапы включают осведомлённость, интерес, желание и действие. Анализ воронки позволяет определить, где компания теряет клиентов и какие действия нужно предпринять для повышения конверсии.</p>
+<p>Каждое взаимодействие с клиентом — это шанс укрепить доверие, повысить ценность бренда и создать положительное впечатление. Хорошо построенная воронка помогает бизнесу оптимизировать маркетинговые усилия и минимизировать потери на каждом этапе продаж.</p>
+</div>
+
+<div class="lesson">
+<h2>Урок 4: Позиционирование и уникальное предложение</h2>
+<p>Позиционирование определяет, как продукт воспринимается на рынке относительно конкурентов. Оно отвечает на вопрос: «Почему клиент должен выбрать именно наш продукт?» Для успешного позиционирования необходимо создать уникальное торговое предложение (УТП) — конкретную ценность, которую компания предоставляет клиенту и которую сложно скопировать конкурентам.</p>
+<p>Чёткое позиционирование помогает сделать бренд узнаваемым, выделиться среди конкурентов и формировать долгосрочные отношения с клиентами. Без правильного позиционирования даже качественный продукт может остаться незамеченным.</p>
+</div>
+
+<div class="lesson">
+<h2>Урок 5: Разработка маркетинговой стратегии</h2>
+<p>Маркетинговая стратегия объединяет все элементы работы компании: продукт, цену, каналы продвижения и место продажи (4P: Product, Price, Place, Promotion). Она должна быть основана на данных, учитывать возможности компании и реальные потребности рынка. Эффективная стратегия позволяет строить долгосрочные планы, тестировать гипотезы, анализировать результаты и быстро адаптироваться к изменениям.</p>
+<p>Стратегия маркетинга — это не набор случайных действий, а системный подход, который обеспечивает рост бизнеса и укрепляет позицию на рынке.</p>
+</div>
+
+<div class="lesson">
+<h2>Урок 6: Современные инструменты маркетинга</h2>
+<p>Сегодня маркетинг активно использует цифровые технологии: социальные сети, контент-маркетинг, аналитические инструменты, CRM-системы и платформы автоматизации. Эти инструменты позволяют компаниям не просто транслировать информацию, а строить диалог с клиентами, получать обратную связь, сегментировать аудиторию и оптимизировать бюджет.</p>
+<p>Технологии — это лишь инструмент. Настоящий успех зависит от понимания людей и умения создавать ценность, которая действительно важна для клиента. Современный маркетолог умеет сочетать аналитику с креативом и стратегическим мышлением.</p>
+</div>
+
+<div class="lesson">
+<h2>Урок 7: Этический маркетинг и долгосрочные отношения</h2>
+<p>Этический маркетинг — это честное представление продукта, уважение к данным клиентов и построение доверительных отношений. Компании, которые действуют этично, создают долгосрочную лояльность аудитории и укрепляют репутацию бренда.</p>
+<p>Этический подход снижает риски негативных отзывов, кризисов и потери доверия. Долгосрочные отношения с клиентами строятся на честности, прозрачности и постоянной ценности, которую бренд предоставляет своим покупателям.</p>
+</div>
+
+<!-- Мини-тест с новым дизайном -->
+<div class="quiz">
+<h3>Мини-тест: Проверь свои знания</h3>
+<form id="quizForm1">
+<p>1. Что такое маркетинг?</p>
+<label><input type="radio" name="q1" value="wrong"> Только реклама</label><br>
+<label><input type="radio" name="q1" value="correct"> Наука и искусство исследования рынка</label><br>
+<label><input type="radio" name="q1" value="wrong"> Продажа товаров</label><br>
+
+<p>2. Целевая аудитория — это:</p>
+<label><input type="radio" name="q2" value="wrong"> Любая группа людей</label><br>
+<label><input type="radio" name="q2" value="correct"> Группа людей, для которых создаётся продукт</label><br>
+<label><input type="radio" name="q2" value="wrong"> Сотрудники компании</label><br>
+
+<p>3. Воронка продаж помогает понять:</p>
+<label><input type="radio" name="q3" value="wrong"> Где находится склад</label><br>
+<label><input type="radio" name="q3" value="correct"> Путь клиента от контакта до покупки</label><br>
+<label><input type="radio" name="q3" value="wrong"> Сколько сотрудников в маркетинге</label><br>
+
+<p>4. Позиционирование продукта:</p>
+<label><input type="radio" name="q4" value="wrong"> Указывает цену</label><br>
+<label><input type="radio" name="q4" value="correct"> Помогает выделиться среди конкурентов</label><br>
+<label><input type="radio" name="q4" value="wrong"> Описывает логистику</label><br>
+
+<p>5. Стратегия маркетинга объединяет:</p>
+<label><input type="radio" name="q5" value="wrong"> Только продукт и цену</label><br>
+<label><input type="radio" name="q5" value="correct"> Продукт, цену, продвижение и место продажи (4P)</label><br>
+
+<button type="button" onclick="checkQuiz('quizForm1','quizResult')">Проверить ответы</button>
+</form>
+<p id="quizResult"></p>
+</div>
+
+</main>
+
+<script>
+// Анимация появления уроков
+document.addEventListener("DOMContentLoaded", () => {
+    const lessons = document.querySelectorAll('.lesson');
+    lessons.forEach((el, i) => {
+        setTimeout(() => {
+            el.style.opacity = '1';
+            el.style.transform = 'translateY(0)';
+            el.style.animation = 'fadeInUp 0.8s ease forwards';
+        }, i * 150);
+    });
+});
+
+// Проверка теста
+function checkQuiz(formId,resultId){
+    let correct = 0;
+    const form = document.getElementById(formId);
+    for(let i=1;i<=5;i++){
+        const q = form['q'+i];
+        for(let j=0;j<q.length;j++){
+            if(q[j].checked && q[j].value==='correct') correct++;
+        }
+    }
+    document.getElementById(resultId).innerHTML = `Вы правильно ответили на ${correct} из 5 вопросов`;
+}
+</script>
+
+</body>
+</html>
